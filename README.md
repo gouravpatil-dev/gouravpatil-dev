@@ -11,13 +11,17 @@ building projects across web development and software engineering.
 - Interested in software engineering, web development, and systems
 
 ## Tech Stack
-**Languages**
-`C` · `C++` · `Java` · `Python` · `JavaScript`
 
-**Web**
-`HTML` · `CSS` · `React` · `Vite`
+**Languages**  
+`C` · `C++` · `Java` · `Python` · `JavaScript` · `TypeScript`
 
-**Tools**
+**Frontend**  
+`HTML` · `CSS` · `React` · `Vite` · `Tailwind CSS`
+
+**Backend & APIs**  
+`Node.js` · `Express` · `REST APIs` · `SQLite` · `MCP`
+
+**Tools**  
 `Git` · `GitHub` · `VS Code` · `Vercel`
 
 ## Currently Learning
