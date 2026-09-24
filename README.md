@@ -1,35 +1,41 @@
-# Hi, I'm Gourav Patil!👋
+<div align="center">
 
-I build software, explore how things work, and learn by building.
+<img src="./assets/hero.svg" alt="Gourav Patil — CSE student, building software, learning systems, shipping projects" width="900">
 
-Currently focused on improving my foundations in computer science while
-building projects across web development and software engineering.
+<br><br>
 
-## About Me
-- Computer Science student at COEP Technological University, Pune
-- Building projects to turn concepts into working software
-- Interested in software engineering, web development, and systems
+<img src="./assets/contrib-heatmap.svg" alt="GitHub contribution heatmap" width="900">
 
-## Tech Stack
+<br><br>
 
-**Languages**  
-`C` · `C++` · `Java` · `Python` · `JavaScript` · `TypeScript`
+<img src="./assets/projects.svg" alt="Projects: settleup, money-rescue, reading-mcp, portfolio" width="900">
 
-**Frontend**  
-`HTML` · `CSS` · `React` · `Vite` · `Tailwind CSS`
+<br>
 
-**Backend & APIs**  
-`Node.js` · `Express` · `REST APIs` · `SQLite` · `MCP`
+<a href="https://github.com/gouravpatil-dev/settleup">settleup</a> ·
+<a href="https://github.com/gouravpatil-dev/money-rescue">money-rescue</a> ·
+<a href="https://github.com/gouravpatil-dev/reading-mcp">reading-mcp</a> ·
+<a href="https://github.com/gouravpatil-dev/portfolio">portfolio</a>
 
-**Tools**  
-`Git` · `GitHub` · `VS Code` · `Vercel`
+</div>
 
-## Currently Learning
-- Data Structures & Algorithms
-- Full-stack development
-- Software engineering fundamentals
-- Building and deploying real-world projects
+<br>
 
-## Connect
-[Portfolio](https://gouravpatil.vercel.app) ·
-[LinkedIn](https://www.linkedin.com/in/gourav-nitin-patil)
+## `$ whoami`
+
+Computer Science student at COEP Technological University, Pune.
+Interested in software engineering, web development, systems, and building useful software.
+
+Also working through DSA in
+[leetcode-solutions](https://github.com/gouravpatil-dev/leetcode-solutions) and
+[hackerrank-solutions](https://github.com/gouravpatil-dev/hackerrank-solutions).
+
+## `$ cat stack`
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,py,ts,js,java,react,vite,nodejs,express,sqlite,git,github" alt="C++, Python, TypeScript, JavaScript, Java, React, Vite, Node.js, Express, SQLite, Git, GitHub">
+</p>
+
+## `$ ./connect`
+
+[LinkedIn](https://www.linkedin.com/in/gourav-nitin-patil) · [Email](mailto:gouravpatil738@gmail.com)
