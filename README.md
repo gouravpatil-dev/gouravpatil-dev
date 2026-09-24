@@ -4,9 +4,6 @@
 
 <br><br>
 
-<img src="./assets/contrib-heatmap.svg" alt="GitHub contribution heatmap" width="900">
-
-<br><br>
 
 <img src="./assets/projects.svg" alt="Projects: settleup, money-rescue, reading-mcp, portfolio" width="900">
 
