@@ -5,14 +5,15 @@
 <br><br>
 
 
-<img src="./assets/projects.svg" alt="Projects: settleup, money-rescue, reading-mcp, portfolio" width="900">
+<img src="./assets/projects.svg" alt="Projects: settleup, money-rescue, reading-mcp, portfolio, options-implied-rnd" width="900">
 
 <br>
 
 <a href="https://github.com/gouravpatil-dev/settleup">settleup</a> ·
 <a href="https://github.com/gouravpatil-dev/money-rescue">money-rescue</a> ·
 <a href="https://github.com/gouravpatil-dev/reading-mcp">reading-mcp</a> ·
-<a href="https://github.com/gouravpatil-dev/portfolio">portfolio</a>
+<a href="https://github.com/gouravpatil-dev/portfolio">portfolio</a> ·
+<a href="https://github.com/gouravpatil-dev/options-implied-rnd">options-implied-rnd</a>
 
 </div>
 
